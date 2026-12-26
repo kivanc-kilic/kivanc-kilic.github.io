@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kıvanç Kılıç – Portfolyo</title>
+<meta name="description" content="Ankara Üniversitesi Bilgisayar Mühendisliği öğrencisi Kıvanç Kılıç'ın projeleri: 3D anatomi atlası, C ve VHDL projeleri, oyun geliştirme.">
+<meta property="og:title" content="Kıvanç Kılıç – Portfolyo">
+<meta property="og:description" content="3D anatomi atlası, C ve VHDL projeleri, oyun geliştirme.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://kivanc-kilic.github.io/">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%23b8452a'/><path d='M10 7v18M22 7L11 16l11 9' stroke='white' stroke-width='3.4' fill='none'/></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="bar">
+  <a class="name" href="#top">Kıvanç Kılıç</a>
+  <nav>
+    <a href="#projeler"><span class="tr">Projeler</span><span class="en" lang="en">Projects</span></a>
+    <a href="#iletisim"><span class="tr">İletişim</span><span class="en" lang="en">Contact</span></a>
+    <button id="lang" type="button" aria-label="Switch to English">EN</button>
+  </nav>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="intro">
+      <h1><span class="tr">3D uygulamalar ve sisteme yakın yazılım geliştiriyorum.</span><span class="en" lang="en">I build 3D applications and low-level software.</span></h1>
+      <p><span class="tr">Ankara Üniversitesi Bilgisayar Mühendisliği 3. sınıf öğrencisiyim. Tıp öğrencilerinin kullandığı bir uygulamanın 3D anatomi atlasını geliştirdim. Hedefim gömülü ve gerçek zamanlı sistemlerde çalışmak.</span><span class="en" lang="en">I am a third-year Computer Engineering student at Ankara University. I developed the 3D anatomy atlas in an app used by medical students. My goal is to work on embedded and real-time systems.</span></p>
+      <p class="links"><a class="btn" href="https://apps.apple.com/tr/app/finito-medical-study-ai/id6740407066"><span class="tr">Uygulamayı App Store'da aç</span><span class="en" lang="en">Open the app on the App Store</span></a> <a href="https://github.com/kivanc-kilic">GitHub</a> <a href="https://www.linkedin.com/in/kivanc-kilic-a526bb31a">LinkedIn</a></p>
+    </div>
+    <figure class="atlas">
+      <div class="stage">
+        <img class="on" src="img/iskelet.webp" width="900" height="900" alt="Baş ve boyun iskelet modeli / Skeletal model of the head and neck">
+        <img src="img/kas.webp" width="900" height="900" alt="Baş ve boyun kas modeli / Muscular model of the head and neck">
+        <img src="img/damar.webp" width="900" height="900" alt="Baş ve boyun damar modeli / Vascular model of the head and neck">
+        <img src="img/sinir.webp" width="900" height="900" alt="Beyin, göz ve sinir modeli / Brain, eye and nerve model">
+      </div>
+      <div class="layers" role="group" aria-label="Anatomi katmanları / Anatomy layers">
+        <button type="button" aria-pressed="true"><span class="tr">İskelet</span><span class="en" lang="en">Bones</span></button>
+        <button type="button" aria-pressed="false"><span class="tr">Kas</span><span class="en" lang="en">Muscles</span></button>
+        <button type="button" aria-pressed="false"><span class="tr">Damar</span><span class="en" lang="en">Vessels</span></button>
+        <button type="button" aria-pressed="false"><span class="tr">Sinir</span><span class="en" lang="en">Nerves</span></button>
+      </div>
+      <figcaption><span class="tr">Kaynak modeller:</span><span class="en" lang="en">Source models:</span> <a href="https://www.z-anatomy.com">Z-Anatomy</a> (CC BY-SA 4.0), BodyParts3D – The Database Center for Life Science (CC BY-SA 2.1 Japan)</figcaption>
+    </figure>
+  </section>
+
+  <section id="projeler" class="work">
+    <h2><span class="tr">Projeler</span><span class="en" lang="en">Projects</span></h2>
+
+    <article>
+      <div class="meta"><h3><span class="tr">3D Anatomi Atlası</span><span class="en" lang="en">3D Anatomy Atlas</span></h3><p>Finito Medicine<br><span class="tr">Eylül 2025 – devam ediyor</span><span class="en" lang="en">September 2025 – present</span></p><p class="tech">Unity, C#, Blender</p></div>
+      <div class="body tr"><p>Tıp öğrencilerine yönelik Finito uygulamasının içindeki etkileşimli atlasın geliştirilmesini üstlendim. Kullanıcı bir yapıya dokunup seçebiliyor, anatomik sistemlere göre filtreleyebiliyor, parçaları gizleyip izole edebiliyor veya saydamlaştırabiliyor.</p><ul><li>30 adıma kadar geri al/yinele: görünürlük, saydamlık ve etiketler birlikte geri yükleniyor.</li><li>Modeller uygulamayla gelmek yerine sonradan indiriliyor.</li></ul><p><a href="https://apps.apple.com/tr/app/finito-medical-study-ai/id6740407066">App Store'da gör</a></p></div>
+      <div class="body en" lang="en"><p>I took charge of developing the interactive atlas inside Finito, an app for medical students. Users can tap to select a structure, filter by anatomical system, and hide, isolate or fade parts.</p><ul><li>Undo/redo for up to 30 steps restores visibility, transparency and labels together.</li><li>Models are downloaded on demand and are not bundled with the app.</li></ul><p><a href="https://apps.apple.com/tr/app/finito-medical-study-ai/id6740407066">View on the App Store</a></p></div>
+    </article>
+
+    <article>
+      <div class="meta"><h3><span class="tr">Mesh ve görüntü işleme araçları</span><span class="en" lang="en">Mesh and image processing tools</span></h3><p>VisionAR<br><span class="tr">Aralık 2024 – Mart 2026</span><span class="en" lang="en">December 2024 – March 2026</span></p><p class="tech">Python, PyTorch, PyMeshLab, Blender</p></div>
+      <div class="body tr"><p>Yapay zekâyla üretilen 3D modelleri kullanılabilir hâle getiren araçlar geliştirdim.</p><ul><li>Poligon sayısını azaltan, dokuyu yeni modele aktaran ve GLB/OBJ dönüşümü yapan işleme hattı.</li><li>Blender temizliğini açık kaynaklı QuadriFlow ile birleştiren üçgen-dörtgen ağ dönüşümü.</li><li>ResNet50 üzerinde transfer öğrenmeyle bitki türü tanıyan sınıflandırma modeli.</li></ul><p>Ekip olarak TÜBİTAK BiGG sürecinde şirketleşme aşamasına kadar ilerledik; şirket kurulamadığı için süreç tamamlanmadı.</p></div>
+      <div class="body en" lang="en"><p>I built tools that make AI-generated 3D models usable.</p><ul><li>A pipeline that reduces polygon counts, transfers textures to the new model and converts GLB/OBJ files.</li><li>Triangle-to-quad mesh conversion combining Blender cleanup with the open-source QuadriFlow tool.</li><li>An image classifier that identifies plant species, using transfer learning on ResNet50.</li></ul><p>As a team, we advanced to the company formation stage of the TÜBİTAK BiGG entrepreneurship program; the process ended there because the company was not established.</p></div>
+    </article>
+
+    <article>
+      <div class="meta"><h3><span class="tr">Çok iş parçacıklı TCP sunucusu</span><span class="en" lang="en">Multithreaded TCP server</span></h3><p><span class="tr">İşletim Sistemleri dersi<br>Aralık 2026</span><span class="en" lang="en">Operating Systems course<br>December 2026</span></p><p class="tech">C, POSIX Threads</p></div>
+      <div class="body tr"><p>Bisiklet kiralama istasyonlarını yöneten bir sunucu. Her istemciye ayrı iş parçacığı açıyor ve metin tabanlı bir protokolle konuşuyor. Bir bisikletin istasyonlar arasında taşınması tek kilit altında yapılıyor, bu yüzden istemciler yarım kalmış bir taşımayı görmüyor.</p></div>
+      <div class="body en" lang="en"><p>A server that manages bike rental stations. It gives each client its own thread and uses a text-based protocol. Moving a bike between stations happens under a single lock, so clients never see a half-finished move.</p></div>
+    </article>
+
+    <article>
+      <div class="meta"><h3><span class="tr">Trafik ışığı kontrolcüsü</span><span class="en" lang="en">Traffic light controller</span></h3><p><span class="tr">Mikroişlemciler dersi, 2 kişilik ekip<br>Aralık 2026</span><span class="en" lang="en">Microprocessors course, team of two<br>December 2026</span></p><p class="tech">VHDL, NVC, Surfer</p></div>
+      <div class="body tr"><p>Bir kavşağın iki yönünü yöneten 8 durumlu sonlu durum makinesi. Yeşil süreleri parametre olarak veriliyor; yoğun yöne 90, diğer yöne 60 saniye verdiğimiz senaryoyu testbench ve dalga formlarıyla doğruladık.</p></div>
+      <div class="body en" lang="en"><p>An eight-state finite state machine that controls both directions of an intersection. Green times are parameters; we used a testbench and waveforms to verify a scenario with 90 seconds for the busy direction and 60 for the other.</p></div>
+    </article>
+
+    <article>
+      <div class="meta"><h3><span class="tr">Unity oyun demosu</span><span class="en" lang="en">Unity game demo</span></h3><p><span class="tr">2 kişilik ekip, geliştiriliyor<br>Eylül 2026 – devam ediyor</span><span class="en" lang="en">Team of two, in development<br>September 2026 – present</span></p><p class="tech">Unity, C#, NavMesh, Unity Version Control</p></div>
+      <div class="body tr"><p>Oyundaki düşmanın yapay zekâsını ve odalar arası geçiş sisteminin temelini yazdım.</p><ul><li>Dolaşma, kovalama ve arama gibi davranışları yöneten durum makinesi.</li><li>Oyuncuyu fark etme kuralları farklı dört düşman modu.</li><li>Oda haritası üzerinde genişlik öncelikli arama (BFS) ile rota bulma.</li></ul></div>
+      <div class="body en" lang="en"><p>I wrote the enemy AI and the foundation of the room traversal system.</p><ul><li>A state machine that drives behaviors such as wandering, chasing and searching.</li><li>Four enemy modes, each with its own rules for noticing the player.</li><li>Route finding over the room map with breadth-first search (BFS).</li></ul></div>
+    </article>
+
+    <article>
+      <div class="meta"><h3>ANKA PROPTECH</h3><p><span class="tr">Emlak Konut Ideathon, 4 kişilik ekip<br>Nisan 2026</span><span class="en" lang="en">Emlak Konut Ideathon, team of four<br>April 2026</span></p><p class="tech"><span class="tr">Çözüm mimarisi</span><span class="en" lang="en">Solution architecture</span></p></div>
+      <div class="body tr"><p>Gayrimenkul değerleme raporları kişisel veri içerdiği için analizde kullanılamıyor. Bu verileri tespit edip maskeleyen, ardından KVKK'ya uygun sentetik veriye dönüştürmeyi hedefleyen sistemin teknik mimarisini tasarladım. Proje fikir aşamasında kaldı.</p></div>
+      <div class="body en" lang="en"><p>Property valuation reports contain personal data, so they cannot be used for analysis. I designed the technical architecture of a system intended to detect and mask that data, then turn it into synthetic data compliant with Turkish data protection law (KVKK). The project stayed at the concept stage.</p></div>
+    </article>
+
+    <article class="wide">
+      <div class="meta"><h3>NEST</h3><p><span class="tr">Konsept proje sitesi<br>Aralık 2026</span><span class="en" lang="en">Concept project website<br>December 2026</span></p><p class="tech">JavaScript, Three.js</p></div>
+      <div class="body"><a href="https://nest-ankara.github.io"><img src="img/nest.webp" loading="lazy" width="1200" height="675" alt="NEST sitesindeki konsept bina görseli / Concept building image from the NEST site"></a><p class="tr">Bir sunum için hazırladığım, konsept ofis ve ticaret merkezini tanıtan site. Bina 3D olarak incelenebiliyor, kat planları ayrı sayfada yer alıyor. <a href="https://nest-ankara.github.io">Siteyi aç</a></p><p class="en" lang="en">A site I built to accompany a presentation of a concept office and retail center. The building can be explored in 3D, with floor plans on a separate page. <a href="https://nest-ankara.github.io">Open the site</a></p></div>
+    </article>
+
+    <article>
+      <div class="meta"><h3><span class="tr">Dil ayrıştırıcıları</span><span class="en" lang="en">Language parsers</span></h3><p><span class="tr">Programlama Dilleri dersi<br>2025</span><span class="en" lang="en">Programming Languages course<br>2025</span></p><p class="tech">C, Lex/Yacc, Python</p></div>
+      <div class="body tr"><p>Kendi tasarladığım küçük bir dil için Lex/Yacc ile sözdizimi analizcisi ve aritmetik ifadeler için Python ile shift-reduce ayrıştırıcı yazdım.</p></div>
+      <div class="body en" lang="en"><p>I wrote a syntax analyzer with Lex/Yacc for a small language I designed, and a shift-reduce parser for arithmetic expressions in Python.</p></div>
+    </article>
+  </section>
+
+  <section id="iletisim" class="contact">
+    <h2><span class="tr">İletişim</span><span class="en" lang="en">Contact</span></h2>
+    <p><a href="mailto:kilic.kivanc321@gmail.com">kilic.kivanc321@gmail.com</a></p>
+    <p><a href="https://www.linkedin.com/in/kivanc-kilic-a526bb31a">LinkedIn</a> <a href="https://github.com/kivanc-kilic">GitHub</a></p>
+  </section>
+</main>
+<script src="main.js"></script>
+</body>
+</html>
