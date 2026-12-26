@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Kıvanç Kılıç'ın eğitimi, deneyimi ve teknik becerileri.">
+    <meta name="author" content="Kıvanç Kılıç">
+    <meta property="og:title" content="Özgeçmiş | Kıvanç Kılıç">
+    <meta property="og:description" content="Kıvanç Kılıç'ın eğitimi, deneyimi ve teknik becerileri.">
+    <title>Özgeçmiş | Kıvanç Kılıç</title>
+    <link rel="icon" href="assets/Logo.png">
+    <link rel="stylesheet" href="css/styles.css">
+    <script>
+        // Set language and theme before the page is painted.
+        (function (root) {
+            var lang = new URLSearchParams(location.search).get('lang');
+            try {
+                if (lang !== 'tr' && lang !== 'en') lang = localStorage.getItem('lang');
+                root.setAttribute('data-theme', localStorage.getItem('theme') || 'light');
+            } catch (e) {}
+            root.lang = lang === 'en' ? 'en' : 'tr';
+            root.classList.add('js');
+        })(document.documentElement);
+    </script>
+</head>
+<body data-title-tr="Özgeçmiş | Kıvanç Kılıç" data-title-en="Resume | Kıvanç Kılıç">
+    <div class="reading-progress" id="readingProgress"></div>
+
+    <nav class="navbar">
+        <a href="index.html" class="logo"><img src="assets/Logo.png" alt="Kıvanç Kılıç"></a>
+        <ul class="nav-links">
+            <li><a href="index.html"><span class="tr">Ana Sayfa</span><span class="en" lang="en">Home</span></a></li>
+            <li><a href="cv.html"><span class="tr">Özgeçmiş</span><span class="en" lang="en">Resume</span></a></li>
+            <li><a href="projects.html"><span class="tr">Projeler</span><span class="en" lang="en">Projects</span></a></li>
+            <li><a href="about.html"><span class="tr">Hakkımda</span><span class="en" lang="en">About</span></a></li>
+            <li><a href="contact.html"><span class="tr">İletişim</span><span class="en" lang="en">Contact</span></a></li>
+        </ul>
+        <div class="nav-tools">
+            <button class="lang-toggle" id="langToggle" type="button">EN</button>
+            <button class="hamburger" type="button" aria-label="Menü / Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+        </div>
+    </nav>
+
+    <main class="main-container">
+        <header class="page-header">
+            <h1><span class="tr">Özgeçmiş</span><span class="en" lang="en">Resume</span></h1>
+            <p><span class="tr">Eğitimim, deneyimim ve teknik becerilerim</span><span class="en" lang="en">My education, experience and technical skills</span></p>
+        </header>
+
+        <section class="cv-section">
+            <div class="cv-section-title"><span class="ico" aria-hidden="true">👤</span><h2><span class="tr">Kişisel Bilgiler</span><span class="en" lang="en">Personal Information</span></h2></div>
+            <div class="info-grid"><div class="info-card"><div class="info-card-label"><span class="tr">Ad Soyad</span><span class="en" lang="en">Full Name</span></div><div class="info-card-value">Kıvanç Kılıç</div></div><div class="info-card"><div class="info-card-label"><span class="tr">Konum</span><span class="en" lang="en">Location</span></div><div class="info-card-value"><span class="tr">Ankara</span><span class="en" lang="en">Ankara, Türkiye</span></div></div><div class="info-card"><div class="info-card-label"><span class="tr">E-posta</span><span class="en" lang="en">Email</span></div><div class="info-card-value"><a href="mailto:kilic.kivanc321@gmail.com">kilic.kivanc321@gmail.com</a></div></div><div class="info-card"><div class="info-card-label"><span class="tr">LinkedIn</span><span class="en" lang="en">LinkedIn</span></div><div class="info-card-value"><a href="https://www.linkedin.com/in/kivanc-kilic-a526bb31a/" target="_blank" rel="noopener">kivanc-kilic-a526bb31a</a></div></div><div class="info-card"><div class="info-card-label"><span class="tr">GitHub</span><span class="en" lang="en">GitHub</span></div><div class="info-card-value"><a href="https://github.com/kivanc-kilic" target="_blank" rel="noopener">kivanc-kilic</a></div></div><div class="info-card"><div class="info-card-label"><span class="tr">Diller</span><span class="en" lang="en">Languages</span></div><div class="info-card-value"><span class="tr">Türkçe (ana dil), İngilizce (B2)</span><span class="en" lang="en">Turkish (native), English (B2)</span></div></div></div>
+        </section>
+        <section class="cv-section">
+            <div class="cv-section-title"><span class="ico" aria-hidden="true">🎓</span><h2><span class="tr">Eğitim</span><span class="en" lang="en">Education</span></h2></div>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <span class="timeline-date"><span class="tr">2024 – 2028 (beklenen)</span><span class="en" lang="en">2024 – 2028 (expected)</span></span>
+                    <h3 class="timeline-title"><span class="tr">Bilgisayar Mühendisliği (Lisans)</span><span class="en" lang="en">B.Sc. in Computer Engineering</span></h3>
+                    <p class="timeline-subtitle"><span class="tr">Ankara Üniversitesi</span><span class="en" lang="en">Ankara University</span></p>
+                    <ul class="timeline-description"><li><span class="tr">3. sınıf, genel not ortalaması 3,54 / 4,00</span><span class="en" lang="en">Third year, GPA 3.54 / 4.00</span></li></ul>
+                </div>
+                <div class="timeline-item">
+                    <span class="timeline-date"><span class="tr">2018 – 2024</span><span class="en" lang="en">2018 – 2024</span></span>
+                    <h3 class="timeline-title"><span class="tr">Lise</span><span class="en" lang="en">High School</span></h3>
+                    <p class="timeline-subtitle"><span class="tr">Ankara Atatürk Anadolu Lisesi</span><span class="en" lang="en">Ankara Atatürk Anadolu High School</span></p>
+                    <ul class="timeline-description"><li><span class="tr">Sayısal bölüm</span><span class="en" lang="en">Science track</span></li></ul>
+                </div></div>
+        </section>
+        <section class="cv-section">
+            <div class="cv-section-title"><span class="ico" aria-hidden="true">💼</span><h2><span class="tr">Deneyim</span><span class="en" lang="en">Experience</span></h2></div>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <span class="timeline-date"><span class="tr">Eylül 2025 – Devam ediyor</span><span class="en" lang="en">September 2025 – Present</span></span>
+                    <h3 class="timeline-title"><span class="tr">3D Model Geliştirici (yarı zamanlı)</span><span class="en" lang="en">3D Model Developer (part-time)</span></h3>
+                    <p class="timeline-subtitle"><span class="tr">Finito Medicine</span><span class="en" lang="en">Finito Medicine</span></p>
+                    <ul class="timeline-description"><li><span class="tr">Uygulamanın etkileşimli 3D anatomi atlasının geliştirilmesini üstlendim.</span><span class="en" lang="en">Took charge of developing the app's interactive 3D anatomy atlas.</span></li><li><span class="tr">Dokunarak seçme, sistemlere göre filtreleme, gizleme, izole etme ve saydamlaştırma özelliklerini geliştirdim.</span><span class="en" lang="en">Built touch selection, filtering by system, and controls to hide, isolate and fade structures.</span></li><li><span class="tr">Geri al/yinele, etiket yönetimi, yapı arama ve uzaktan model indirme modüllerini yazdım.</span><span class="en" lang="en">Wrote the undo/redo, label management, structure search and remote model download modules.</span></li></ul>
+                </div>
+                <div class="timeline-item">
+                    <span class="timeline-date"><span class="tr">Aralık 2024 – Mart 2026</span><span class="en" lang="en">December 2024 – March 2026</span></span>
+                    <h3 class="timeline-title"><span class="tr">Yapay Zekâ ve Araç Geliştirici (yarı zamanlı)</span><span class="en" lang="en">AI and Tools Developer (part-time)</span></h3>
+                    <p class="timeline-subtitle"><span class="tr">VisionAR</span><span class="en" lang="en">VisionAR</span></p>
+                    <ul class="timeline-description"><li><span class="tr">3D modellerin poligon sayısını azaltan, doku aktarımı ve GLB/OBJ dönüşümü yapan bir işleme hattı geliştirdim.</span><span class="en" lang="en">Developed a pipeline that reduces 3D model polygon counts, transfers textures and converts GLB/OBJ files.</span></li><li><span class="tr">Blender temizliğini açık kaynaklı QuadriFlow ile birleştirerek üçgen-dörtgen ağ dönüşümünü otomatikleştirdim.</span><span class="en" lang="en">Automated triangle-to-quad mesh conversion by combining Blender cleanup with the open-source QuadriFlow tool.</span></li><li><span class="tr">ResNet50 üzerinde transfer öğrenmeyle bitki türü tanıyan bir model geliştirdim.</span><span class="en" lang="en">Developed a model that identifies plant species, using transfer learning on ResNet50.</span></li></ul>
+                </div></div>
+        </section>
+        <section class="cv-section">
+            <div class="cv-section-title"><span class="ico" aria-hidden="true">🚀</span><h2><span class="tr">Girişimcilik ve Yarışma</span><span class="en" lang="en">Entrepreneurship and Competitions</span></h2></div>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <span class="timeline-date"><span class="tr">VisionAR ekibi</span><span class="en" lang="en">VisionAR team</span></span>
+                    <h3 class="timeline-title"><span class="tr">TÜBİTAK BiGG Girişimcilik Programı</span><span class="en" lang="en">TÜBİTAK BiGG Entrepreneurship Program</span></h3>
+                    <p class="timeline-subtitle"><span class="tr">Ekip başvurusu</span><span class="en" lang="en">Team application</span></p>
+                    <ul class="timeline-description"><li><span class="tr">Şirketleşme aşamasına kadar ilerledik; şirket kurulamadığı için süreç tamamlanmadı.</span><span class="en" lang="en">We advanced to the company formation stage; the process ended there because the company was not established.</span></li></ul>
+                </div>
+                <div class="timeline-item">
+                    <span class="timeline-date"><span class="tr">Nisan 2026</span><span class="en" lang="en">April 2026</span></span>
+                    <h3 class="timeline-title"><span class="tr">Emlak Konut Ideathon</span><span class="en" lang="en">Emlak Konut Ideathon</span></h3>
+                    <p class="timeline-subtitle"><span class="tr">ANKA PROPTECH, Yazılım Geliştirici</span><span class="en" lang="en">ANKA PROPTECH, Software Developer</span></p>
+                    <ul class="timeline-description"><li><span class="tr">4 kişilik ekipte çözümün teknik mimarisini tasarladım ve teknoloji sunumunu hazırladım.</span><span class="en" lang="en">Designed the solution's technical architecture and prepared the technology presentation in a team of four.</span></li></ul>
+                </div></div>
+        </section>
+        <section class="cv-section" id="skills">
+            <div class="cv-section-title"><span class="ico" aria-hidden="true">⚡</span><h2><span class="tr">Beceriler</span><span class="en" lang="en">Skills</span></h2></div>
+            <div class="skills-grid"><div class="skill-item"><div class="skill-header"><h3 class="skill-name">C</h3></div><p class="skill-use"><span class="tr">Çok iş parçacıklı TCP sunucusu, Lex/Yacc ile dil analizcisi</span><span class="en" lang="en">Multithreaded TCP server, language analyzer with Lex/Yacc</span></p></div><div class="skill-item"><div class="skill-header"><h3 class="skill-name">VHDL</h3></div><p class="skill-use"><span class="tr">Durum makinesi tasarımı, testbench ve dalga formu ile doğrulama</span><span class="en" lang="en">State machine design, verification with a testbench and waveforms</span></p></div><div class="skill-item"><div class="skill-header"><h3 class="skill-name">Unity, C#</h3></div><p class="skill-use"><span class="tr">Mobil 3D anatomi atlası, oyunda düşman yapay zekâsı</span><span class="en" lang="en">Mobile 3D anatomy atlas, enemy AI in a game</span></p></div><div class="skill-item"><div class="skill-header"><h3 class="skill-name">Python</h3></div><p class="skill-use"><span class="tr">Mesh işleme hatları, shift-reduce ayrıştırıcı</span><span class="en" lang="en">Mesh processing pipelines, shift-reduce parser</span></p></div><div class="skill-item"><div class="skill-header"><h3 class="skill-name">PyTorch</h3></div><p class="skill-use"><span class="tr">ResNet50 ile transfer öğrenme</span><span class="en" lang="en">Transfer learning with ResNet50</span></p></div><div class="skill-item"><div class="skill-header"><h3 class="skill-name">Blender, PyMeshLab</h3></div><p class="skill-use"><span class="tr">Model temizleme, sadeleştirme ve format dönüşümü</span><span class="en" lang="en">Model cleanup, simplification and format conversion</span></p></div><div class="skill-item"><div class="skill-header"><h3 class="skill-name">JavaScript, Three.js</h3></div><p class="skill-use"><span class="tr">3D incelemeli web siteleri</span><span class="en" lang="en">Websites with 3D viewers</span></p></div><div class="skill-item"><div class="skill-header"><h3 class="skill-name">Git, Unity Version Control</h3></div><p class="skill-use"><span class="tr">Tek başına ve ekip içinde sürüm kontrolü</span><span class="en" lang="en">Version control, solo and in teams</span></p></div></div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 <span>Kıvanç Kılıç</span></p>
+    </footer>
+
+    <button class="theme-toggle" id="themeToggle" type="button" aria-label="Koyu tema / Dark mode"></button>
+    <script src="js/script.js"></script>
+</body>
+</html>

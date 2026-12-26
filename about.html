@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Kıvanç Kılıç kimdir, neyle ilgilenir, neyi hedefler.">
+    <meta name="author" content="Kıvanç Kılıç">
+    <meta property="og:title" content="Hakkımda | Kıvanç Kılıç">
+    <meta property="og:description" content="Kıvanç Kılıç kimdir, neyle ilgilenir, neyi hedefler.">
+    <title>Hakkımda | Kıvanç Kılıç</title>
+    <link rel="icon" href="assets/Logo.png">
+    <link rel="stylesheet" href="css/styles.css">
+    <script>
+        // Set language and theme before the page is painted.
+        (function (root) {
+            var lang = new URLSearchParams(location.search).get('lang');
+            try {
+                if (lang !== 'tr' && lang !== 'en') lang = localStorage.getItem('lang');
+                root.setAttribute('data-theme', localStorage.getItem('theme') || 'light');
+            } catch (e) {}
+            root.lang = lang === 'en' ? 'en' : 'tr';
+            root.classList.add('js');
+        })(document.documentElement);
+    </script>
+</head>
+<body data-title-tr="Hakkımda | Kıvanç Kılıç" data-title-en="About | Kıvanç Kılıç">
+    <div class="reading-progress" id="readingProgress"></div>
+
+    <nav class="navbar">
+        <a href="index.html" class="logo"><img src="assets/Logo.png" alt="Kıvanç Kılıç"></a>
+        <ul class="nav-links">
+            <li><a href="index.html"><span class="tr">Ana Sayfa</span><span class="en" lang="en">Home</span></a></li>
+            <li><a href="cv.html"><span class="tr">Özgeçmiş</span><span class="en" lang="en">Resume</span></a></li>
+            <li><a href="projects.html"><span class="tr">Projeler</span><span class="en" lang="en">Projects</span></a></li>
+            <li><a href="about.html"><span class="tr">Hakkımda</span><span class="en" lang="en">About</span></a></li>
+            <li><a href="contact.html"><span class="tr">İletişim</span><span class="en" lang="en">Contact</span></a></li>
+        </ul>
+        <div class="nav-tools">
+            <button class="lang-toggle" id="langToggle" type="button">EN</button>
+            <button class="hamburger" type="button" aria-label="Menü / Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+        </div>
+    </nav>
+
+    <main class="main-container">
+        <header class="page-header">
+            <h1><span class="tr">Hakkımda</span><span class="en" lang="en">About Me</span></h1>
+            <p><span class="tr">Kısaca ben</span><span class="en" lang="en">A short introduction</span></p>
+        </header>
+        <section class="about-grid">
+            <div class="about-content">
+                <h2><span class="tr">Merhaba! 👋</span><span class="en" lang="en">Hello! 👋</span></h2><p><span class="tr">Ankara Üniversitesi Bilgisayar Mühendisliği 3. sınıf öğrencisiyim. Yazılıma 3D ve yapay zekâ tarafından girdim: VisionAR'da 3D modelleri sadeleştiren ve dönüştüren araçlar geliştirdim.</span><span class="en" lang="en">I am a third-year Computer Engineering student at Ankara University. I came to software through 3D and AI: at VisionAR I built tools that simplify and convert 3D models.</span></p><p><span class="tr">Finito Medicine'da, tıp öğrencilerinin kullandığı uygulamanın 3D anatomi atlasını geliştirmeyi üstlendim. Şu sıralar iki kişilik bir ekiple Unity'de bir oyun geliştiriyor, düşman yapay zekâsını yazıyorum.</span><span class="en" lang="en">At Finito Medicine I took charge of developing the 3D anatomy atlas in an app used by medical students. I am also building a Unity game in a team of two, where I write the enemy AI.</span></p><p><span class="tr">Derslerde C ile çok iş parçacıklı bir sunucu ve VHDL ile bir trafik ışığı kontrolcüsü yazınca sisteme yakın yazılıma ilgim arttı. Hedefim bu birikimi gömülü ve gerçek zamanlı sistemlere taşımak.</span><span class="en" lang="en">Writing a multithreaded server in C and a traffic light controller in VHDL for my courses drew me toward low-level software. My goal is to apply this background to embedded and real-time systems.</span></p>
+            </div>
+            <aside class="about-sidebar"><div class="about-card"><h3>🎯 <span class="tr">Hobiler</span><span class="en" lang="en">Hobbies</span></h3><ul><li><span class="tr">Web geliştirme</span><span class="en" lang="en">Web development</span></li><li><span class="tr">Video oyunları</span><span class="en" lang="en">Video games</span></li><li><span class="tr">Film izlemek</span><span class="en" lang="en">Watching movies</span></li><li><span class="tr">Kitap okumak</span><span class="en" lang="en">Reading</span></li><li><span class="tr">Fotoğrafçılık</span><span class="en" lang="en">Photography</span></li></ul></div><div class="about-card"><h3>💡 <span class="tr">İlgi alanları</span><span class="en" lang="en">Interests</span></h3><ul><li><span class="tr">Gömülü sistemler</span><span class="en" lang="en">Embedded systems</span></li><li><span class="tr">3D grafik ve mesh işleme</span><span class="en" lang="en">3D graphics and mesh processing</span></li><li><span class="tr">Oyun yapay zekâsı</span><span class="en" lang="en">Game AI</span></li><li><span class="tr">Bilgisayarlı görü</span><span class="en" lang="en">Computer vision</span></li></ul></div>
+            </aside>
+        </section>
+        <section class="cv-section">
+            <div class="cv-section-title"><span class="ico" aria-hidden="true">✨</span><h2><span class="tr">Değerlerim</span><span class="en" lang="en">My Values</span></h2></div>
+            <div class="values-grid"><div class="value-card"><div class="value-icon" aria-hidden="true">🎯</div><h3><span class="tr">Kalite</span><span class="en" lang="en">Quality</span></h3><p><span class="tr">Ayrıntılara dikkat ederim ve işi en iyi hâline getirmeye çalışırım.</span><span class="en" lang="en">I pay attention to detail and try to get the work to its best state.</span></p></div><div class="value-card"><div class="value-icon" aria-hidden="true">📖</div><h3><span class="tr">Sürekli öğrenme</span><span class="en" lang="en">Continuous Learning</span></h3><p><span class="tr">Yeni şeyler öğrenmeye ve kendimi geliştirmeye açığım.</span><span class="en" lang="en">I am open to learning new things and improving.</span></p></div><div class="value-card"><div class="value-icon" aria-hidden="true">🤝</div><h3><span class="tr">Takım çalışması</span><span class="en" lang="en">Teamwork</span></h3><p><span class="tr">Açık iletişime ve birlikte daha iyi sonuç alınacağına inanırım.</span><span class="en" lang="en">I value open communication and believe we get better results together.</span></p></div><div class="value-card"><div class="value-icon" aria-hidden="true">⚡</div><h3><span class="tr">Problem çözme</span><span class="en" lang="en">Problem Solving</span></h3><p><span class="tr">Zor problemlerle uğraşmak beni motive eder.</span><span class="en" lang="en">Working on hard problems motivates me.</span></p></div></div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 <span>Kıvanç Kılıç</span></p>
+    </footer>
+
+    <button class="theme-toggle" id="themeToggle" type="button" aria-label="Koyu tema / Dark mode"></button>
+    <script src="js/script.js"></script>
+</body>
+</html>

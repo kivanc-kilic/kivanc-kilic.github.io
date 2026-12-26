@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Kıvanç Kılıç'ın projeleri: 3D anatomi atlası, TCP sunucusu, VHDL trafik ışığı, Unity oyunu ve daha fazlası.">
+    <meta name="author" content="Kıvanç Kılıç">
+    <meta property="og:title" content="Projeler | Kıvanç Kılıç">
+    <meta property="og:description" content="Kıvanç Kılıç'ın projeleri: 3D anatomi atlası, TCP sunucusu, VHDL trafik ışığı, Unity oyunu ve daha fazlası.">
+    <title>Projeler | Kıvanç Kılıç</title>
+    <link rel="icon" href="assets/Logo.png">
+    <link rel="stylesheet" href="css/styles.css">
+    <script>
+        // Set language and theme before the page is painted.
+        (function (root) {
+            var lang = new URLSearchParams(location.search).get('lang');
+            try {
+                if (lang !== 'tr' && lang !== 'en') lang = localStorage.getItem('lang');
+                root.setAttribute('data-theme', localStorage.getItem('theme') || 'light');
+            } catch (e) {}
+            root.lang = lang === 'en' ? 'en' : 'tr';
+            root.classList.add('js');
+        })(document.documentElement);
+    </script>
+</head>
+<body data-title-tr="Projeler | Kıvanç Kılıç" data-title-en="Projects | Kıvanç Kılıç">
+    <div class="reading-progress" id="readingProgress"></div>
+
+    <nav class="navbar">
+        <a href="index.html" class="logo"><img src="assets/Logo.png" alt="Kıvanç Kılıç"></a>
+        <ul class="nav-links">
+            <li><a href="index.html"><span class="tr">Ana Sayfa</span><span class="en" lang="en">Home</span></a></li>
+            <li><a href="cv.html"><span class="tr">Özgeçmiş</span><span class="en" lang="en">Resume</span></a></li>
+            <li><a href="projects.html"><span class="tr">Projeler</span><span class="en" lang="en">Projects</span></a></li>
+            <li><a href="about.html"><span class="tr">Hakkımda</span><span class="en" lang="en">About</span></a></li>
+            <li><a href="contact.html"><span class="tr">İletişim</span><span class="en" lang="en">Contact</span></a></li>
+        </ul>
+        <div class="nav-tools">
+            <button class="lang-toggle" id="langToggle" type="button">EN</button>
+            <button class="hamburger" type="button" aria-label="Menü / Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+        </div>
+    </nav>
+
+    <main class="main-container">
+        <header class="page-header">
+            <h1><span class="tr">Projeler</span><span class="en" lang="en">Projects</span></h1>
+            <p><span class="tr">3D uygulamalar, sisteme yakın yazılım, oyun ve web projelerim</span><span class="en" lang="en">My 3D applications, low-level software, game and web projects</span></p>
+        </header>
+        <section class="projects-grid">
+            <article class="project-card">
+                <div class="project-image"><img class="fit" src="img/kas.webp" width="900" height="900" alt="3D kas modeli / 3D muscle model"></div>
+                <div class="project-content">
+                    <h2 class="project-title"><span class="tr">3D Anatomi Atlası</span><span class="en" lang="en">3D Anatomy Atlas</span></h2>
+                    <p class="project-meta"><span class="tr">Finito Medicine, Eylül 2025 – devam ediyor</span><span class="en" lang="en">Finito Medicine, September 2025 – present</span></p>
+                    <p class="project-description"><span class="tr">Tıp öğrencilerine yönelik uygulamadaki etkileşimli atlas. Yapılara dokunup seçme, sistemlere göre filtreleme, izole etme ve 30 adıma kadar geri alma var.</span><span class="en" lang="en">The interactive atlas in an app for medical students. Users can tap to select structures, filter by system, isolate parts and undo up to 30 steps.</span></p>
+                    <div class="project-tags"><span class="project-tag">Unity</span><span class="project-tag">C#</span><span class="project-tag">Blender</span></div><div class="project-links"><a href="https://apps.apple.com/tr/app/finito-medical-study-ai/id6740407066" target="_blank" rel="noopener" class="project-link">App Store →</a></div>
+                </div>
+            </article>
+            <article class="project-card">
+                <div class="project-image"><span aria-hidden="true">🖥️</span></div>
+                <div class="project-content">
+                    <h2 class="project-title"><span class="tr">Çok İş Parçacıklı TCP Sunucusu</span><span class="en" lang="en">Multithreaded TCP Server</span></h2>
+                    <p class="project-meta"><span class="tr">Ders projesi, Aralık 2026</span><span class="en" lang="en">Course project, December 2026</span></p>
+                    <p class="project-description"><span class="tr">Bisiklet kiralama istasyonlarını yöneten sunucu. Her istemciye ayrı iş parçacığı açıyor, paylaşılan veriyi mutex ile koruyor.</span><span class="en" lang="en">A server that manages bike rental stations. It gives each client its own thread and protects shared data with a mutex.</span></p>
+                    <div class="project-tags"><span class="project-tag">C</span><span class="project-tag">POSIX Threads</span><span class="project-tag">TCP</span></div>
+                </div>
+            </article>
+            <article class="project-card">
+                <div class="project-image"><span aria-hidden="true">🚦</span></div>
+                <div class="project-content">
+                    <h2 class="project-title"><span class="tr">Trafik Işığı Kontrolcüsü</span><span class="en" lang="en">Traffic Light Controller</span></h2>
+                    <p class="project-meta"><span class="tr">2 kişilik ders projesi, Aralık 2026</span><span class="en" lang="en">Two-person course project, December 2026</span></p>
+                    <p class="project-description"><span class="tr">Kavşağın iki yönünü yöneten 8 durumlu durum makinesi. Yeşil süreleri parametrik; testbench ve dalga formlarıyla doğruladık.</span><span class="en" lang="en">An eight-state machine that controls both directions of an intersection. Green times are configurable; we verified it with a testbench and waveforms.</span></p>
+                    <div class="project-tags"><span class="project-tag">VHDL</span><span class="project-tag">NVC</span><span class="project-tag">Surfer</span></div>
+                </div>
+            </article>
+            <article class="project-card">
+                <div class="project-image"><span aria-hidden="true">🎮</span></div>
+                <div class="project-content">
+                    <h2 class="project-title"><span class="tr">Unity Oyun Demosu</span><span class="en" lang="en">Unity Game Demo</span></h2>
+                    <p class="project-meta"><span class="tr">2 kişilik ekip, Eylül 2026 – devam ediyor</span><span class="en" lang="en">Team of two, September 2026 – present</span></p>
+                    <p class="project-description"><span class="tr">Durum makinesine dayalı düşman yapay zekâsını, dört davranış modunu ve odalar arası BFS ile rota bulmayı yazdım.</span><span class="en" lang="en">I wrote the state machine-based enemy AI, four behavior modes, and BFS route finding between rooms.</span></p>
+                    <div class="project-tags"><span class="project-tag">Unity</span><span class="project-tag">C#</span><span class="project-tag">NavMesh</span></div>
+                </div>
+            </article>
+            <article class="project-card">
+                <div class="project-image"><img src="img/nest.webp" width="1200" height="675" alt="NEST konsept bina görseli / NEST concept building image"></div>
+                <div class="project-content">
+                    <h2 class="project-title"><span class="tr">NEST Tanıtım Sitesi</span><span class="en" lang="en">NEST Showcase Site</span></h2>
+                    <p class="project-meta"><span class="tr">Konsept proje, Aralık 2026</span><span class="en" lang="en">Concept project, December 2026</span></p>
+                    <p class="project-description"><span class="tr">Konsept bir ofis ve ticaret merkezi için hazırladığım site. Bina 3D incelenebiliyor, kat planları ayrı sayfada.</span><span class="en" lang="en">A site I built for a concept office and retail center, with a 3D view of the building and a separate floor plan page.</span></p>
+                    <div class="project-tags"><span class="project-tag">JavaScript</span><span class="project-tag">Three.js</span><span class="project-tag">CSS</span></div><div class="project-links"><a href="https://nest-ankara.github.io" target="_blank" rel="noopener" class="project-link"><span class="tr">Siteyi aç →</span><span class="en" lang="en">Open site →</span></a><a href="https://github.com/kivanc-kilic/nest-site" target="_blank" rel="noopener" class="project-link">GitHub →</a></div>
+                </div>
+            </article>
+            <article class="project-card">
+                <div class="project-image"><span aria-hidden="true">🔺</span></div>
+                <div class="project-content">
+                    <h2 class="project-title"><span class="tr">Mesh İşleme Hatları</span><span class="en" lang="en">Mesh Processing Pipelines</span></h2>
+                    <p class="project-meta"><span class="tr">VisionAR, 2025</span><span class="en" lang="en">VisionAR, 2025</span></p>
+                    <p class="project-description"><span class="tr">Poligon azaltma, doku aktarımı ve format dönüşümü yapan araçlar. Üçgen-dörtgen dönüşümünde açık kaynaklı QuadriFlow kullanılıyor.</span><span class="en" lang="en">Tools for polygon reduction, texture transfer and format conversion. Triangle-to-quad conversion uses the open-source QuadriFlow tool.</span></p>
+                    <div class="project-tags"><span class="project-tag">Python</span><span class="project-tag">PyMeshLab</span><span class="project-tag">Blender</span></div>
+                </div>
+            </article>
+            <article class="project-card">
+                <div class="project-image"><span aria-hidden="true">🌿</span></div>
+                <div class="project-content">
+                    <h2 class="project-title"><span class="tr">PlantShip Bitki Tanıma</span><span class="en" lang="en">PlantShip Plant Recognition</span></h2>
+                    <p class="project-meta"><span class="tr">VisionAR, Mart 2025</span><span class="en" lang="en">VisionAR, March 2025</span></p>
+                    <p class="project-description"><span class="tr">Fotoğraftan bitki türünü tanıyan ve bakım bilgisi veren model. ResNet50 üzerinde transfer öğrenme kullandım.</span><span class="en" lang="en">A model that identifies a plant species from a photo and returns care information. I used transfer learning on ResNet50.</span></p>
+                    <div class="project-tags"><span class="project-tag">Python</span><span class="project-tag">PyTorch</span><span class="project-tag">ResNet50</span></div>
+                </div>
+            </article>
+            <article class="project-card">
+                <div class="project-image"><span aria-hidden="true">🏙️</span></div>
+                <div class="project-content">
+                    <h2 class="project-title"><span class="tr">ANKA PROPTECH</span><span class="en" lang="en">ANKA PROPTECH</span></h2>
+                    <p class="project-meta"><span class="tr">Emlak Konut Ideathon, Nisan 2026</span><span class="en" lang="en">Emlak Konut Ideathon, April 2026</span></p>
+                    <p class="project-description"><span class="tr">Değerleme raporlarındaki kişisel verileri maskeleyip sentetik veriye dönüştürmeyi hedefleyen sistemin teknik mimarisi. Fikir aşamasında kaldı.</span><span class="en" lang="en">The technical architecture of a system intended to mask personal data in valuation reports and turn it into synthetic data. It stayed at the concept stage.</span></p>
+                    <div class="project-tags"><span class="project-tag"><span class="tr">Mimari</span><span class="en" lang="en">Architecture</span></span><span class="project-tag">KVKK</span><span class="project-tag"><span class="tr">4 kişilik ekip</span><span class="en" lang="en">Team of four</span></span></div>
+                </div>
+            </article>
+            <article class="project-card">
+                <div class="project-image"><span aria-hidden="true">🧩</span></div>
+                <div class="project-content">
+                    <h2 class="project-title"><span class="tr">Dil Ayrıştırıcıları</span><span class="en" lang="en">Language Parsers</span></h2>
+                    <p class="project-meta"><span class="tr">Ders projeleri, 2025</span><span class="en" lang="en">Course projects, 2025</span></p>
+                    <p class="project-description"><span class="tr">Kendi tasarladığım küçük bir dil için Lex/Yacc ile sözdizimi analizcisi, Python ile shift-reduce ayrıştırıcı.</span><span class="en" lang="en">A syntax analyzer with Lex/Yacc for a small language I designed, and a shift-reduce parser in Python.</span></p>
+                    <div class="project-tags"><span class="project-tag">C</span><span class="project-tag">Lex/Yacc</span><span class="project-tag">Python</span></div>
+                </div>
+            </article>
+        </section>
+        <p class="credit"><span class="tr">Anatomi görselleri:</span><span class="en" lang="en">Anatomy images:</span> <a href="https://www.z-anatomy.com" target="_blank" rel="noopener">Z-Anatomy</a> (CC BY-SA 4.0), BodyParts3D – The Database Center for Life Science (CC BY-SA 2.1 Japan)</p>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 <span>Kıvanç Kılıç</span></p>
+    </footer>
+
+    <button class="theme-toggle" id="themeToggle" type="button" aria-label="Koyu tema / Dark mode"></button>
+    <script src="js/script.js"></script>
+</body>
+</html>

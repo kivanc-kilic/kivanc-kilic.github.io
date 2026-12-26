@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Kıvanç Kılıç ile iletişim: e-posta, LinkedIn ve GitHub.">
+    <meta name="author" content="Kıvanç Kılıç">
+    <meta property="og:title" content="İletişim | Kıvanç Kılıç">
+    <meta property="og:description" content="Kıvanç Kılıç ile iletişim: e-posta, LinkedIn ve GitHub.">
+    <title>İletişim | Kıvanç Kılıç</title>
+    <link rel="icon" href="assets/Logo.png">
+    <link rel="stylesheet" href="css/styles.css">
+    <script>
+        // Set language and theme before the page is painted.
+        (function (root) {
+            var lang = new URLSearchParams(location.search).get('lang');
+            try {
+                if (lang !== 'tr' && lang !== 'en') lang = localStorage.getItem('lang');
+                root.setAttribute('data-theme', localStorage.getItem('theme') || 'light');
+            } catch (e) {}
+            root.lang = lang === 'en' ? 'en' : 'tr';
+            root.classList.add('js');
+        })(document.documentElement);
+    </script>
+</head>
+<body data-title-tr="İletişim | Kıvanç Kılıç" data-title-en="Contact | Kıvanç Kılıç">
+    <div class="reading-progress" id="readingProgress"></div>
+
+    <nav class="navbar">
+        <a href="index.html" class="logo"><img src="assets/Logo.png" alt="Kıvanç Kılıç"></a>
+        <ul class="nav-links">
+            <li><a href="index.html"><span class="tr">Ana Sayfa</span><span class="en" lang="en">Home</span></a></li>
+            <li><a href="cv.html"><span class="tr">Özgeçmiş</span><span class="en" lang="en">Resume</span></a></li>
+            <li><a href="projects.html"><span class="tr">Projeler</span><span class="en" lang="en">Projects</span></a></li>
+            <li><a href="about.html"><span class="tr">Hakkımda</span><span class="en" lang="en">About</span></a></li>
+            <li><a href="contact.html"><span class="tr">İletişim</span><span class="en" lang="en">Contact</span></a></li>
+        </ul>
+        <div class="nav-tools">
+            <button class="lang-toggle" id="langToggle" type="button">EN</button>
+            <button class="hamburger" type="button" aria-label="Menü / Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+        </div>
+    </nav>
+
+    <main class="main-container">
+        <header class="page-header">
+            <h1><span class="tr">İletişim</span><span class="en" lang="en">Contact</span></h1>
+            <p><span class="tr">Sorular ve iş birlikleri için bana ulaşabilirsin</span><span class="en" lang="en">Get in touch with questions or ideas for working together</span></p>
+        </header>
+        <section class="contact-grid">
+            <div class="contact-info"><div class="contact-card"><div class="contact-icon" aria-hidden="true">📧</div><div class="contact-details"><h2><span class="tr">E-posta</span><span class="en" lang="en">Email</span></h2><p><a href="mailto:kilic.kivanc321@gmail.com">kilic.kivanc321@gmail.com</a></p></div></div><div class="contact-card"><div class="contact-icon" aria-hidden="true">📍</div><div class="contact-details"><h2><span class="tr">Konum</span><span class="en" lang="en">Location</span></h2><p><span class="tr">Ankara</span><span class="en" lang="en">Ankara, Türkiye</span></p></div></div><div class="contact-card"><div class="contact-icon" aria-hidden="true">💼</div><div class="contact-details"><h2><span class="tr">LinkedIn</span><span class="en" lang="en">LinkedIn</span></h2><p><a href="https://www.linkedin.com/in/kivanc-kilic-a526bb31a/" target="_blank" rel="noopener">linkedin.com/in/kivanc-kilic-a526bb31a</a></p></div></div><div class="contact-card"><div class="contact-icon" aria-hidden="true">🐙</div><div class="contact-details"><h2><span class="tr">GitHub</span><span class="en" lang="en">GitHub</span></h2><p><a href="https://github.com/kivanc-kilic" target="_blank" rel="noopener">github.com/kivanc-kilic</a></p></div></div></div>
+            <div class="contact-form-container">
+                <h2><span class="tr">Mesaj yaz</span><span class="en" lang="en">Write a message</span></h2>
+                <form id="contactForm" novalidate>
+                    <div class="form-group"><label for="name"><span class="tr">Ad Soyad</span><span class="en" lang="en">Full Name</span></label><input type="text" id="name" name="name" data-ph-tr="Adını yaz" data-ph-en="Enter your name" placeholder="Adını yaz" required><span class="error-message" role="alert"></span></div>
+                    <div class="form-group"><label for="message"><span class="tr">Mesaj</span><span class="en" lang="en">Message</span></label><textarea id="message" name="message" data-ph-tr="Mesajını yaz..." data-ph-en="Write your message..." placeholder="Mesajını yaz..." required></textarea><span class="error-message" role="alert"></span></div>
+                    <button type="submit" class="submit-btn"><span class="btn-text"><span class="tr">E-posta olarak aç</span><span class="en" lang="en">Open as email</span></span></button>
+                    <div id="formMessage" class="form-message" role="status"></div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 <span>Kıvanç Kılıç</span></p>
+    </footer>
+
+    <button class="theme-toggle" id="themeToggle" type="button" aria-label="Koyu tema / Dark mode"></button>
+    <script src="js/script.js"></script>
+</body>
+</html>
